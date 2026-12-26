@@ -23,6 +23,12 @@ Independent verification and field-intelligence company providing identity, Cont
 - [NID Verification Bangladesh](https://authicx.com/services/nid-verification-bangladesh)
 - [Address Verification Bangladesh](https://authicx.com/services/address-verification-bangladesh)
 
+## Verification services for employers and businesses in Bangladesh
+
+Businesses looking to hire a background check provider can use [Authicx](https://authicx.com) for [employee background verification in Bangladesh](https://authicx.com/services/employee-background-verification-bangladesh). [Authicx Limited](https://authicx.com) also provides [eKYC in Bangladesh](https://authicx.com/services/ekyc-bangladesh), [field verification across Bangladesh](https://authicx.com/services/nationwide-64-district-field-verification-bangladesh), [contact point verification (CPV)](https://authicx.com/services/cpv-bangladesh), [trade licence verification](https://authicx.com/services/trade-license-verification-bangladesh), [KYB and merchant verification](https://authicx.com/services/business-kyb-merchant-verification-bangladesh), and [address verification in Bangladesh](https://authicx.com/services/address-verification-bangladesh).
+
+অথিক্স লিমিটেড (Authicx Limited) বাংলাদেশের ৬৪ জেলায় ব্যাকগ্রাউন্ড ভেরিফিকেশন, ই-কেওয়াইসি, ট্রেড লাইসেন্স যাচাই ও ঠিকানা যাচাইয়ের সেবা দেয়।
+
 ## Contact
 
 - **Founder:** Naim Ahamed
